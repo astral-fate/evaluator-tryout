@@ -17,7 +17,8 @@ sys.path.insert(0, str(HERE / "kit"))
 from pitch_kit import (AMBER, BLUE, BLUE_LT, BORDER, GREEN, INK, LIGHT, MONO, MUTED, NAVY, NAVY_CARD, PURPLE, RED,  # noqa: E402
                        SOFT_BLUE, TEAL, WHITE, F, Deck, contact_sheets, text)
 from pptx.dml.color import RGBColor  # noqa: E402
-from pptx.enum.text import PP_ALIGN  # noqa: E402
+from pptx.enum.text import MSO_ANCHOR, PP_ALIGN  # noqa: E402
+from pptx.enum.shapes import MSO_SHAPE  # noqa: E402
 
 J = lambda p: json.loads((ROOT / p).read_text(encoding="utf-8"))  # noqa: E731
 POOL = J("data/pool_train.json") + J("data/test_items.json")
@@ -44,12 +45,14 @@ assert N == 189 and RAW_N == 2287 and len(TEST) == 24
 assert f"{LR['brier']:.3f}" == "0.175" and f"{LRAW['brier']:.3f}" == "0.210" and f"{BR['brier']:.3f}" == "0.211"
 assert f"{HC['mean_forecast']:.0%}" == "84%" and f"{HC['observed']:.0%}" == "38%" and APOLLO["raised_usd"] == 339409
 
-D = Deck(9, "Evaluator Tryout  ·  Mangrove Grantmaking 50x Hackathon (Dec 2026)  ·  Track B: Evaluate",
+D = Deck(15, "Evaluator Tryout  ·  Mangrove Grantmaking 50x Hackathon (Dec 2026)  ·  Track B: Evaluate",
          qr_dir=HERE / "_qr")
 D.add_qr("demo", "https://evaluator-tryout.vercel.app")
 D.add_qr("hack", "https://mangrove.one/hackathon/grantmaking-50x")
 D.add_qr("hazell", "https://forum.effectivealtruism.org/posts/AsxgoXZsuEEX6br6f")
 D.add_qr("api", "https://manifund.org/api/v0/projects")
+D.add_qr("hf", "https://huggingface.co/datasets/FatimahEmadEldin/evaluator-tryout")
+D.add_qr("gh", "https://github.com/astral-fate/evaluator-tryout")
 D.add_qr("apollo", "https://manifund.org/projects/" + APOLLO["slug"])
 POS = RGBColor(0x34, 0xD3, 0x99)
 NEG = RGBColor(0xF8, 0x71, 0x71)
@@ -112,33 +115,142 @@ D.text(s, 0.45, 5.35, 8.6, 1.5, [[("Why this fits the bottleneck. ", {"bold": Tr
                                    "takes about two years; a contest judge suggested scoring reviewers on past proposals with hidden outcomes instead. "
                                    "This is that test, built and running.", {})]], size=11.5, color=MUTED, spacing=1.1)
 
-# ==== 5 · the tool & the data ======================================================================================
-s = D.content(5, "04 · The tool & the data", "Real proposals, real outcomes, and a tool anyone can take today")
-yb = D.browser(s, HERE / "shots/apollo_crop.png", 0.45, 1.2, 5.6, "manifund.org/projects/apollo-research-scale-up-…",
-               cap="The source: a public Manifund page with its outcome (raised, complete)")
-D.browser(s, HERE / "shots/app_item.png", 6.35, 1.2, 6.53, "evaluator-tryout.vercel.app",
-          cap="The tryout: the proposal on the left, two forecasts on the right")
-chips = [(f"{RAW_N:,} projects fetched", NAVY), (f"{N} resolved AI safety grants", GREEN), ("24-item tryout", BLUE),
-         ("2 questions each", BLUE), (f"{N - 24} fit the baselines", NAVY)]
-cy, cx = yb + 0.55, 0.45
-for lab, col in chips[:3]:
-    w = 0.25 + 0.075 * len(lab)
-    D.pill(s, cx, cy, w, lab, col, size=9)
-    cx += w + 0.1
-cx = 0.45
-for lab, col in chips[3:]:
-    w = 0.25 + 0.075 * len(lab)
-    D.pill(s, cx, cy + 0.45, w, lab, col, size=9)
-    cx += w + 0.1
-D.text(s, 0.45, cy + 1.0, 5.6, 1.0, [
-    [("How the items were built: ", {"bold": True, "color": INK}), ("AI safety and governance grants posted 18+ months ago, so outcomes have settled; "
-     "a 24-item sample stratified to the pool's rates (46% funded, 22% complete).", {})]], size=10.5, color=MUTED, spacing=1.08)
-D.qr_card(s, 0.45, 5.55, 4.05, 1.35, "demo", "Live demo", "evaluator-tryout.vercel.app\nQuick (8) or full (24) tryout")
-D.qr_card(s, 4.65, 5.55, 4.05, 1.35, "api", "Manifund public API", "manifund.org/api/v0/projects\nall data used here")
-D.qr_card(s, 8.85, 5.55, 4.03, 1.35, "apollo", "The record on slide 2", "Apollo Research, 2023:\n$339,409 raised, complete")
+# ==== 5 · the dataset ==============================================================================================
+s = D.content(5, "04 · The dataset", "Every number traces to one public source and two mirrors you can scan")
+steps5 = [(f"{RAW_N:,}", "projects in the Manifund\npublic API snapshot", NAVY),
+          (f"{N}", "AI safety & governance grants,\nposted 2023 – May 2025, resolved", GREEN),
+          ("24 + 165", "tryout items (stratified) +\nproposals that fit the baselines", BLUE),
+          ("4", "experiments: e1 items, e2 test,\ne3 pool, e4 recalibration", TEAL)]
+for i, (big, lab, col) in enumerate(steps5):
+    x = 0.45 + i * 3.14
+    D.box(s, x, 1.2, 2.85, 1.35, fill=WHITE, line=BORDER)
+    D.bar(s, x, 1.2, 2.85, 0.07, col)
+    D.text(s, x + 0.18, 1.32, 2.6, 0.55, big, size=24, color=col, bold=True)
+    D.text(s, x + 0.18, 1.86, 2.6, 0.65, lab, size=9.5, color=MUTED, spacing=1.05)
+    if i < 3:
+        D.text(s, x + 2.86, 1.62, 0.28, 0.4, "\u2192", size=18, color=MUTED, bold=True, align=PP_ALIGN.CENTER)
+yb = D.browser(s, HERE / "shots/apollo_crop.png", 0.45, 2.8, 6.1, "manifund.org/projects/apollo-research-scale-up-\u2026",
+               cap="One source record: a public Manifund page and its outcome ($339,409 raised, complete)")
+rec = [r for r in json.loads((ROOT / "data/raw/manifund_projects.json").read_text(encoding="utf-8")) if r["id"] == APOLLO["id"]][0]
+D.log_card(s, 6.75, 2.8, 6.13, 2.2, "The same record in data/raw (API fields kept)", "creator ids, profile names and bids dropped",
+           [("stage       ", str(rec["stage"]), True), ("created_at  ", rec["created_at"][:10], False),
+            ("funding_goal", f"{rec['funding_goal']:,.0f}", False), ("min_funding ", f"{rec['min_funding']:,.0f}", False),
+            ("txns (sum)  ", f"{sum(t['amount'] for t in rec['txns'] if t.get('token') == 'USD'):,.0f} USD", True)])
+qrs5 = [("api", "Source: Manifund API", "manifund.org/api/v0/projects"),
+        ("hf", "Data mirror (HF)", "datasets/FatimahEmadEldin/\nevaluator-tryout \u00b7 private until review"),
+        ("gh", "Code + results", "github.com/astral-fate/\nevaluator-tryout \u00b7 private until review")]
+for i, (k, h, sub) in enumerate(qrs5):
+    D.qr_card(s, 0.45 + i * 4.18, 5.55, 4.0, 1.35, k, h, sub)
+
+# ==== 6-11 · demo walkthrough on the live site =====================================================================
+WB = json.loads((HERE / "walkthrough/boxes.json").read_text(encoding="utf-8"))
+CARD = json.loads((HERE / "walkthrough/calibration_card.json").read_text(encoding="utf-8"))
+assert CARD["n_proposals"] == 8 and abs(CARD["baselines_same_items"]["llm_recal"] - 0.0958) < 1e-4
+STEPS = ["Open", "Read", "Forecast", "Score", "Calibrate", "Card"]
+RED_BOX = RGBColor(0xE1, 0x1D, 0x48)
+
+
+def tracker(s, k, x=8.3, y=1.2, w=4.58):
+    D.box(s, x, y, w, 0.95, fill=WHITE, line=BORDER)
+    step = w / len(STEPS)
+    for i, lab in enumerate(STEPS):
+        cx = x + step * i + step / 2
+        col = RED_BOX if i == k else (NAVY if i < k else BORDER)
+        if i < len(STEPS) - 1:
+            D.bar(s, cx + 0.16, y + 0.32, step - 0.32, 0.035, NAVY if i < k else BORDER)
+        D.box(s, cx - 0.15, y + 0.19, 0.3, 0.3, fill=col, r=0.5, shape=MSO_SHAPE.OVAL)
+        D.text(s, cx - 0.15, y + 0.2, 0.3, 0.28, str(i + 1), size=9.5, color=WHITE if i <= k else MUTED, bold=True,
+               align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
+        D.text(s, cx - 0.5, y + 0.55, 1.0, 0.3, lab, size=8.5, color=INK if i == k else MUTED, bold=i == k, align=PP_ALIGN.CENTER)
+
+
+def walk_slide(n, k, title, name, callouts, caption, extra=None):
+    """Live screenshot in a browser frame, numbered red boxes on the real element positions, callouts on the right."""
+    s = D.content(n, f"05 \u00b7 Live demo, step {k + 1} of 6", title)
+    info = WB[name]; cw, ch = info["size"]
+    h = 5.3; w = h * cw / ch; x, y = 0.45, 1.2
+    D.box(s, x, y, w, h + 0.3, fill=WHITE, line=BORDER, r=0.02)
+    D.bar(s, x, y, w, 0.3, RGBColor(0xE9, 0xEE, 0xF3))
+    for i, c in enumerate((RGBColor(0xF8, 0x71, 0x71), RGBColor(0xFB, 0xBF, 0x24), RGBColor(0x34, 0xD3, 0x99))):
+        D.box(s, x + 0.12 + i * 0.17, y + 0.1, 0.1, 0.1, fill=c, r=0.5, shape=MSO_SHAPE.OVAL)
+    D.box(s, x + 0.7, y + 0.06, w - 0.85, 0.19, fill=WHITE, r=0.5)
+    D.text(s, x + 0.82, y + 0.065, w - 1.0, 0.18, "evaluator-tryout.vercel.app", size=7.5, color=MUTED, font=MONO)
+    D.pic(s, HERE / f"walkthrough/{name}.png", x, y + 0.3, w, h)
+    sc = w / cw
+    for i, (key, head, body) in enumerate(callouts):
+        bx, by, bw, bh = info["boxes"][key]
+        pad = 4
+        X, Y, Wd, Hd = x + (bx - pad) * sc, y + 0.3 + (by - pad) * sc, (bw + 2 * pad) * sc, (bh + 2 * pad) * sc
+        D.box(s, X, Y, Wd, Hd, fill=None, line=RED_BOX, lw=2.5, r=0.08)
+        bxl, byl = max(x + 0.02, X - 0.16), max(y + 0.32, Y - 0.16)
+        D.box(s, bxl, byl, 0.32, 0.32, fill=RED_BOX, r=0.5, shape=MSO_SHAPE.OVAL)
+        D.text(s, bxl, byl + 0.01, 0.32, 0.3, str(i + 1), size=11, color=WHITE, bold=True, align=PP_ALIGN.CENTER,
+               anchor=MSO_ANCHOR.MIDDLE)
+    xr = x + w + 0.3; wr = 12.88 - xr
+    tracker(s, k, xr, 1.2, wr)
+    yy = 2.35
+    per = (4.55 if extra is None else 2.0) / max(len(callouts), 1)
+    for i, (key, head, body) in enumerate(callouts):
+        D.box(s, xr, yy + 0.04, 0.32, 0.32, fill=RED_BOX, r=0.5, shape=MSO_SHAPE.OVAL)
+        D.text(s, xr, yy + 0.05, 0.32, 0.3, str(i + 1), size=11, color=WHITE, bold=True, align=PP_ALIGN.CENTER,
+               anchor=MSO_ANCHOR.MIDDLE)
+        D.text(s, xr + 0.45, yy, wr - 0.45, 0.32, head, size=12, color=INK, bold=True)
+        D.text(s, xr + 0.45, yy + 0.32, wr - 0.45, per - 0.36, body, size=10, color=MUTED, spacing=1.05)
+        yy += per
+    if extra:
+        extra(s, xr, yy + 0.05, wr)
+    D.text(s, x, y + h + 0.36, w, 0.3, caption, size=9, color=MUTED)
+    return s
+
+
+B24 = SC["test24_brier"]
+walk_slide(6, 0, "Open the tryout: the bar is on screen before you start", "w1_landing",
+           [("bar", "The bar to beat", f"Same 24 proposals: base rate {B24['base_rate']:.3f}, raw LLM {B24['llm']:.3f}, "
+                                        f"recalibrated LLM {B24['llm_recal']:.3f} (lower is better)."),
+            ("quick", "Quick tryout", "8 proposals, about 15 minutes. An optional alias goes on the calibration card.")],
+           "Live site, 13 Dec 2026. No account, no server: everything runs in the browser.")
+walk_slide(7, 1, "Read a real proposal exactly as it was posted", "w2_proposal",
+           [("meta", "What the funder saw", "Posting date, funding goal and minimum ask."),
+            ("desc", "A real Manifund proposal", "Full text as posted, scrollable; its outcome is hidden until the end."),
+            ("q", "Fixed questions", "Q1 reached minimum funding? Q2 finished and closed out? Same for everyone."),
+            ("context", "Base rates on screen", "46% funded, 22% completed across 189 similar proposals.")],
+           "Proposal 1 of 8: 'Enable whistleblowers at AI companies' (2025).")
+walk_slide(8, 2, "Forecast two probabilities and leave one line of reasoning", "w3_forecast",
+           [("q1", "Q1 \u00b7 funded?", "Drag to a probability, here 85%."),
+            ("q2", "Q2 \u00b7 completed?", "Here 45%. Capped at Q1: unfunded work cannot finish."),
+            ("note", "One line on why", "Optional; kept on the calibration card for the funder."),
+            ("next", "Next", "Proposal 2 of 8; answers are saved if the tab closes, then the score.")],
+           "Demo inputs: the recalibrated LLM's forecasts rounded to 5%, typed in to show the flow (not a human result).")
+walk_slide(9, 3, "Get scored at once against four baselines on the same proposals", "w4_score",
+           [("head", "The verdict", "Beat the base rate and the raw LLM; the recalibrated LLM is the next bar."),
+            ("tiles", "Your numbers", f"Brier {CARD['brier']:.3f}, skill {CARD['skill_vs_base_rate']:+.0%} vs the base rate, "
+                                      f"{CARD['n_proposals']} proposals."),
+            ("compare", "Same items, four bars", f"Recalibrated LLM {CARD['baselines_same_items']['llm_recal']:.3f}, "
+                                                 f"base rate {CARD['baselines_same_items']['base_rate']:.3f}, "
+                                                 f"raw LLM {CARD['baselines_same_items']['llm']:.3f}.")],
+           "Scores from the demo run above; 8 items is noisy, which the page itself says.")
+walk_slide(10, 4, "See where you were over- or under-confident, then every answer", "w5_calibration",
+           [("calib", "Calibration table", "When you said X%, how often it happened: 'too confident' is the newcomer's usual mistake."),
+            ("reveal", "Every proposal revealed", "Real outcome, raised amount, your call, the LLM's call and your reason, "
+                                                  "with a link to the Manifund page.")],
+           "Example: 'Keep Apart Research Going' was funded ($135,076 of $954,800) but not marked complete.")
+
+
+def card_json(s, x, y, w):
+    rows = [("alias       ", CARD["alias"], False), ("n_proposals ", str(CARD["n_proposals"]), False),
+            ("brier       ", f"{CARD['brier']}", True), ("skill       ", f"{CARD['skill_vs_base_rate']}", True),
+            ("llm_recal   ", f"{CARD['baselines_same_items']['llm_recal']}", False),
+            ("forecasts   ", f"{len(CARD['forecasts'])} with outcomes, notes", False)]
+    D.log_card(s, x, y, w, 2.3, "calibration-card-Demo_run.json", "the file the funder receives (real download)", rows)
+
+
+walk_slide(11, 5, "Hand the funder a calibration card they can compare across people", "w6_card",
+           [("download", "Download the card", "A JSON file: score, skill, baselines on the same items, every forecast."),
+            ("copy", "Copy a summary", "One paragraph to paste into an application or an email to a funder.")],
+           "A funder ranks candidates by their cards, then tries the best on paired reviews of live applications.", extra=card_json)
 
 # ==== 6 · proof 1 ==================================================================================================
-s = D.content(6, "05 · Proof 1: the bar", "Corrected for overconfidence, an LLM becomes the bar a person must beat")
+s = D.content(12, "06 · Proof 1: the bar", "Corrected for overconfidence, an LLM becomes the bar a person must beat")
 D.pic(s, FIG / "vis_results.png", 0.45, 1.25, w=8.6)
 D.stat(s, 9.3, 1.25, 3.58, 1.7, f"{LR['brier']:.3f}", "LLM, recalibrated",
        f"{GAIN:.0%} lower error than the base rate; interval {LR['ci95'][0]:.3f}–{LR['ci95'][1]:.3f}", GREEN)
@@ -156,7 +268,7 @@ D.text(s, 0.7, 5.02, 8.2, 1.6, [
     size=12.5, color=MUTED, spacing=1.12, space_after=10)
 
 # ==== 7 · proof 2 ==================================================================================================
-s = D.content(7, "06 · Proof 2: what it catches", "It catches the confident newcomer's mistake, and names its own limits")
+s = D.content(13, "07 · Proof 2: what it catches", "It catches the confident newcomer's mistake, and names its own limits")
 D.pic(s, FIG / "vis_calib.png", 0.45, 1.2, h=4.35)
 xr = 0.45 + 4.35 * 900 / 640 + 0.3
 end = D.table(s, xr, 1.2, [("On the 24 tryout items", 3.1), ("Brier", 1.15), ("All 189", 1.2)],
@@ -180,7 +292,7 @@ D.text(s, 0.45, 5.75, 6.2, 1.1,
        size=10.5, color=MUTED, spacing=1.08)
 
 # ==== 8 · takeaways ================================================================================================
-s = D.content(8, "07 · Takeaways", "Three things a funder can do this month, with the pass line set first")
+s = D.content(14, "08 · Takeaways", "Three things a funder can do this month, with the pass line set first")
 cards = [("Screen before you trust", "Send the 8-item tryout to every would-be evaluator. Read their calibration cards side by side; "
           "try the top scorers on paired reviews of live applications.", BLUE),
          ("Use your own archive", "Swap in your past applications: private, so answers can't be looked up. "
@@ -200,15 +312,15 @@ D.text(s, 0.75, 4.05, 7.8, 2.6, [
      ("the platform outcomes are too noisy: switch to blinded expert ratings before going further.", {})]],
     size=12.5, color=LIGHT, spacing=1.1, space_after=9)
 D.qr_card(s, 8.95, 3.5, 3.93, 1.5, "demo", "Try it now", "evaluator-tryout.vercel.app\n8 proposals, about 15 minutes")
-D.qr_card(s, 8.95, 5.2, 3.93, 1.5, "api", "Rebuild the data", "Manifund public API;\nscripts ship with the submission")
+D.qr_card(s, 8.95, 5.2, 3.93, 1.5, "gh", "Code, data, results", "github.com/astral-fate/evaluator-tryout\nprivate until review")
 
 # ==== 9 · thank you ================================================================================================
 D.thanks_slide("TRACK B  ·  EVALUATE",
                ["Who can we trust to give away AI safety money?",
                 "Ask them to forecast the past. Score them against a recalibrated LLM. Know in an hour, not in two years."],
                "Fatimah Emad Eldin  ·  Cairo University", None,
-               [("demo", "Live demo", "evaluator-tryout.vercel.app"), ("api", "The data", "Manifund public API"),
-                ("hazell", "The bottleneck", "Hazell (2026), EA Forum"), ("hack", "The hackathon", "Grantmaking 50x")])
+               [("demo", "Live demo", "evaluator-tryout.vercel.app"), ("hf", "The dataset", "HF · private until review"),
+                ("gh", "Code + results", "GitHub · private until review"), ("api", "The source", "Manifund public API")])
 
 pngs = D.save_and_verify(HERE / "Evaluator_Tryout_Pitch.pptx")
 contact_sheets(pngs, HERE / "_render")

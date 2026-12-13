@@ -124,7 +124,8 @@ results/e4_recalibration/         recalibrated scores and per-proposal forecasts
 results/summary.json              merged headline numbers (read by the app, figures, slides and README check)
 figures/                          generated figures, never hand-edited
 web/                              the static app deployed at evaluator-tryout.vercel.app
-slides/                           pitch deck (PPTX + PDF), its builder, kit/ and source screenshots
+slides/                           pitch deck (PPTX + PDF, 15 slides), build_pitch_deck.py, kit/, shots/
+slides/capture_walkthrough.py     drives the live site end to end -> slides/walkthrough/ (screenshots + highlight boxes)
 docs/                             app screenshots, AI disclosure, demo video script
 ```
 

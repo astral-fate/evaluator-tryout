@@ -1,0 +1,98 @@
+{
+ "tryout": "Evaluator Tryout v1 (Manifund 2023–2025, AI safety and governance)",
+ "alias": "Demo run",
+ "started": "2026-12-13T15:11:46.955Z",
+ "finished": "2026-12-13T15:11:48.869Z",
+ "n_proposals": 8,
+ "n_forecasts": 16,
+ "brier": 0.0972,
+ "skill_vs_base_rate": 0.4445,
+ "baselines_same_items": {
+  "base_rate": 0.175,
+  "word_count": 0.1763,
+  "llm": 0.2327,
+  "llm_recal": 0.0958
+ },
+ "forecasts": [
+  {
+   "manifund_slug": "enable-whistleblowers-at-ai-companies",
+   "funded": 0.15,
+   "complete": 0.1,
+   "note": null,
+   "outcome": {
+    "funded": 0,
+    "complete": 0
+   }
+  },
+  {
+   "manifund_slug": "keep-apart-research-going-global-ai-safety-research--talent-pipeline",
+   "funded": 0.85,
+   "complete": 0.45,
+   "note": "Established org and a small minimum; completion depends on a long research agenda.",
+   "outcome": {
+    "funded": 1,
+    "complete": 0
+   }
+  },
+  {
+   "manifund_slug": "urgent-travel-funding-to-present-research-at-tais25-iclr-and-govai-summit-",
+   "funded": 0.55,
+   "complete": 0.3,
+   "note": null,
+   "outcome": {
+    "funded": 0,
+    "complete": 0
+   }
+  },
+  {
+   "manifund_slug": "the-end-of-man",
+   "funded": 0.05,
+   "complete": 0.05,
+   "note": null,
+   "outcome": {
+    "funded": 0,
+    "complete": 0
+   }
+  },
+  {
+   "manifund_slug": "talos-network-needs-your-support-in-2025",
+   "funded": 0.4,
+   "complete": 0.2,
+   "note": null,
+   "outcome": {
+    "funded": 0,
+    "complete": 0
+   }
+  },
+  {
+   "manifund_slug": "neuronpedia---ai-safety-game",
+   "funded": 0.85,
+   "complete": 0.5,
+   "note": null,
+   "outcome": {
+    "funded": 1,
+    "complete": 1
+   }
+  },
+  {
+   "manifund_slug": "riesgos-catastrficos-globales",
+   "funded": 0.55,
+   "complete": 0.25,
+   "note": null,
+   "outcome": {
+    "funded": 0,
+    "complete": 0
+   }
+  },
+  {
+   "manifund_slug": "ranked-contributable-compendium-of-alignment-plans---ai-planscom",
+   "funded": 0.2,
+   "complete": 0.15,
+   "note": null,
+   "outcome": {
+    "funded": 0,
+    "complete": 0
+   }
+  }
+ ]
+}
