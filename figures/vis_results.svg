@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="520" viewBox="0 0 1500 520" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><style>
+.h1{font-size:34px;font-weight:700;fill:#0F172A}.h2{font-size:23px;font-weight:700;fill:#0F172A}
+.h3{font-size:17px;font-weight:700;fill:#0F172A}.t{font-size:15px;fill:#1E293B}.t2{font-size:14px;fill:#1E293B}
+.t2b{font-size:14px;font-weight:700;fill:#0F172A}.s{font-size:13px;fill:#475569}.th{font-size:13px;font-weight:700;fill:#FFFFFF}
+.tag{font-size:12px;font-weight:700;fill:#FFFFFF}.hw{font-size:19px;font-weight:700;fill:#FFFFFF}
+.m{font-family:Consolas, monospace;font-size:13px;fill:#1E293B}.big{font-size:40px;font-weight:700}
+</style></defs>
+<rect width="1500" height="520" fill="#FFFFFF"/>
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.10"/></filter>
+<filter id="sh2" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+<linearGradient id="hd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B91C1C"/></marker>
+</defs>
+<text x="30" y="44" font-size="19" font-weight="700" fill="#0F172A" text-anchor="start">Brier score on all 189 resolved proposals, out of sample (lower is better; bars show 95% bootstrap intervals)</text>
+<line x1="468" y1="80" x2="468" y2="430" stroke="#E2E8F0" stroke-dasharray="3 4"/>
+<text x="468.3333333333334" y="460" font-size="15" font-weight="400" fill="#475569" text-anchor="middle">0.14</text>
+<line x1="645" y1="80" x2="645" y2="430" stroke="#E2E8F0" stroke-dasharray="3 4"/>
+<text x="645.0" y="460" font-size="15" font-weight="400" fill="#475569" text-anchor="middle">0.16</text>
+<line x1="822" y1="80" x2="822" y2="430" stroke="#E2E8F0" stroke-dasharray="3 4"/>
+<text x="821.6666666666665" y="460" font-size="15" font-weight="400" fill="#475569" text-anchor="middle">0.18</text>
+<line x1="998" y1="80" x2="998" y2="430" stroke="#E2E8F0" stroke-dasharray="3 4"/>
+<text x="998.3333333333334" y="460" font-size="15" font-weight="400" fill="#475569" text-anchor="middle">0.20</text>
+<line x1="1175" y1="80" x2="1175" y2="430" stroke="#E2E8F0" stroke-dasharray="3 4"/>
+<text x="1175.0" y="460" font-size="15" font-weight="400" fill="#475569" text-anchor="middle">0.22</text>
+<line x1="1352" y1="80" x2="1352" y2="430" stroke="#E2E8F0" stroke-dasharray="3 4"/>
+<text x="1351.6666666666665" y="460" font-size="15" font-weight="400" fill="#475569" text-anchor="middle">0.24</text>
+<line x1="1097" y1="80" x2="1097" y2="430" stroke="#94A3B8" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="1105.3719820874771" y="96" font-size="14" font-weight="600" fill="#475569" text-anchor="start">base rate</text>
+<text x="30" y="138" font-size="20" font-weight="600" fill="#0F172A" text-anchor="start">Historical base rate</text>
+<line x1="936" y1="130" x2="1262" y2="130" stroke="#64748B" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
+<circle cx="1097" cy="130" r="12" fill="#64748B"/>
+<text x="1280.463184031527" y="137" font-size="19" font-weight="800" fill="#64748B" text-anchor="start">0.211</text>
+<text x="30" y="220" font-size="20" font-weight="600" fill="#0F172A" text-anchor="start">Proposal length model</text>
+<line x1="938" y1="212" x2="1283" y2="212" stroke="#64748B" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
+<circle cx="1113" cy="212" r="12" fill="#64748B"/>
+<text x="1301.013843942142" y="219" font-size="19" font-weight="800" fill="#64748B" text-anchor="start">0.213</text>
+<text x="30" y="302" font-size="20" font-weight="600" fill="#0F172A" text-anchor="start">LLM, raw forecasts</text>
+<line x1="881" y1="294" x2="1310" y2="294" stroke="#6D28D9" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
+<circle cx="1086" cy="294" r="12" fill="#6D28D9"/>
+<text x="1327.7854497354497" y="301" font-size="19" font-weight="800" fill="#6D28D9" text-anchor="start">0.210</text>
+<text x="30" y="384" font-size="20" font-weight="700" fill="#0F172A" text-anchor="start">LLM, recalibrated</text>
+<line x1="570" y1="376" x2="985" y2="376" stroke="#1D4ED8" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
+<circle cx="775" cy="376" r="12" fill="#1D4ED8"/>
+<text x="1002.611601817138" y="383" font-size="19" font-weight="800" fill="#1D4ED8" text-anchor="start">0.175</text>
+<text x="30" y="500" font-size="14" font-weight="400" fill="#475569" text-anchor="start">Base-rate, length and recalibration models fitted with 10-fold cross-validation; LLM = Qwen 3.8 27B via the Adaption API, temperature 0.</text>
+</svg>

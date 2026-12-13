@@ -1,0 +1,7 @@
+# analysis and web export use the standard library only
+# figures and slides:
+python-pptx>=1.0
+Pillow>=10
+qrcode>=7
+opencv-python>=4.8   # QR decode check in slides/kit/deck_helpers.py
+# also needed for figures/slides: a Chromium browser (SVG -> PNG) and LibreOffice (PPTX -> PDF)

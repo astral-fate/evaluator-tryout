@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="600" viewBox="0 0 1500 600" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><style>
+.h1{font-size:34px;font-weight:700;fill:#0F172A}.h2{font-size:23px;font-weight:700;fill:#0F172A}
+.h3{font-size:17px;font-weight:700;fill:#0F172A}.t{font-size:15px;fill:#1E293B}.t2{font-size:14px;fill:#1E293B}
+.t2b{font-size:14px;font-weight:700;fill:#0F172A}.s{font-size:13px;fill:#475569}.th{font-size:13px;font-weight:700;fill:#FFFFFF}
+.tag{font-size:12px;font-weight:700;fill:#FFFFFF}.hw{font-size:19px;font-weight:700;fill:#FFFFFF}
+.m{font-family:Consolas, monospace;font-size:13px;fill:#1E293B}.big{font-size:40px;font-weight:700}
+</style></defs>
+<rect width="1500" height="600" fill="#F8FAFC"/>
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.10"/></filter>
+<filter id="sh2" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+<linearGradient id="hd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B91C1C"/></marker>
+</defs>
+<text x="20" y="40" font-size="24" font-weight="700" fill="#0F172A" text-anchor="start">One sitting: read, forecast, get scored against outcomes that already happened</text>
+<rect x="20" y="80" width="215" height="230" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="20" y="80" width="215" height="8" rx="4" fill="#1E3A5F"/>
+<circle cx="127.5" cy="150" r="40" fill="#E8EEF6"/>
+<g transform="translate(127.5,150) scale(1.5) translate(-127.5,-150)">
+<rect x="113.5" y="138" width="28" height="4" rx="2" fill="#1E3A5F"/>
+<rect x="113.5" y="145" width="19" height="4" rx="2" fill="#1E3A5F"/>
+<rect x="113.5" y="152" width="28" height="4" rx="2" fill="#1E3A5F"/>
+<rect x="113.5" y="159" width="19" height="4" rx="2" fill="#1E3A5F"/>
+</g>
+<text x="127.5" y="228" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">Past proposals</text>
+<text x="127.5" y="260" font-size="16" font-weight="400" fill="#475569" text-anchor="middle">189 resolved</text>
+<text x="127.5" y="284" font-size="16" font-weight="400" fill="#475569" text-anchor="middle">Manifund grants</text>
+<path d="M238,195 L262,195" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="265" y="80" width="215" height="230" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="265" y="80" width="215" height="8" rx="4" fill="#1E3A5F"/>
+<circle cx="372.5" cy="150" r="40" fill="#E8EEF6"/>
+<g transform="translate(372.5,150) scale(1.5) translate(-372.5,-150)">
+<path d="M357.5,138 h30 l-11,12 v11 l-8,4 v-15 z" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="2" stroke-linejoin="round"/>
+</g>
+<text x="372.5" y="228" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">Outcome hidden</text>
+<text x="372.5" y="260" font-size="16" font-weight="400" fill="#475569" text-anchor="middle">funding and</text>
+<text x="372.5" y="284" font-size="16" font-weight="400" fill="#475569" text-anchor="middle">completion masked</text>
+<path d="M483,195 L507,195" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="510" y="80" width="215" height="230" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="510" y="80" width="215" height="8" rx="4" fill="#0F766E"/>
+<circle cx="617.5" cy="150" r="40" fill="#E0F2F1"/>
+<circle cx="617.5" cy="140.8" r="12.0" fill="#0F766E"/><path d="M592.7,180.8 Q592.7,156.0 617.5,156.0 Q642.3,156.0 642.3,180.8 Z" fill="#0F766E"/>
+<text x="617.5" y="228" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">Candidate reads</text>
+<text x="617.5" y="260" font-size="16" font-weight="400" fill="#475569" text-anchor="middle">the proposal</text>
+<text x="617.5" y="284" font-size="16" font-weight="400" fill="#475569" text-anchor="middle">as it was posted</text>
+<path d="M728,195 L752,195" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="755" y="80" width="215" height="230" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="755" y="80" width="215" height="8" rx="4" fill="#0F766E"/>
+<circle cx="862.5" cy="150" r="40" fill="#E0F2F1"/>
+<g transform="translate(862.5,150) scale(1.5) translate(-862.5,-150)">
+<rect x="848.5" y="153" width="5" height="9" rx="1.5" fill="#0F766E" transform="translate(0,0)"/>
+<rect x="848.5" y="144" width="5" height="18" rx="1.5" fill="#0F766E" transform="translate(7,0)"/>
+<rect x="848.5" y="149" width="5" height="13" rx="1.5" fill="#0F766E" transform="translate(14,0)"/>
+<rect x="848.5" y="138" width="5" height="24" rx="1.5" fill="#0F766E" transform="translate(21,0)"/>
+</g>
+<text x="862.5" y="228" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">Two forecasts</text>
+<text x="862.5" y="260" font-size="16" font-weight="400" fill="#475569" text-anchor="middle">funded?</text>
+<text x="862.5" y="284" font-size="16" font-weight="400" fill="#475569" text-anchor="middle">completed?</text>
+<path d="M973,195 L997,195" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="1000" y="80" width="215" height="230" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="1000" y="80" width="215" height="8" rx="4" fill="#1D4ED8"/>
+<circle cx="1107.5" cy="150" r="40" fill="#E0E7FF"/>
+<g transform="translate(1107.5,150) scale(1.5) translate(-1107.5,-150)">
+<path d="M1096.5,136 h22 v26 l-3.7,-3 l-3.7,3 l-3.7,-3 l-3.7,3 l-3.7,-3 l-3.5,3 z" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/><path d="M1101.5,143 h12 M1101.5,149 h12 M1101.5,155 h7" stroke="#1D4ED8" stroke-width="2"/>
+</g>
+<text x="1107.5" y="228" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">Brier score</text>
+<text x="1107.5" y="260" font-size="16" font-weight="400" fill="#475569" text-anchor="middle">vs 4 baselines</text>
+<text x="1107.5" y="284" font-size="16" font-weight="400" fill="#475569" text-anchor="middle">on the same items</text>
+<path d="M1218,195 L1242,195" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="1245" y="80" width="215" height="230" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="1245" y="80" width="215" height="8" rx="4" fill="#1D4ED8"/>
+<circle cx="1352.5" cy="150" r="40" fill="#E0E7FF"/>
+<path d="M1352.5,124 L1374.6,133.88 L1374.6,151.3 Q1374.6,168.72 1352.5,176 Q1330.4,168.72 1330.4,151.3 L1330.4,133.88 Z" fill="#1D4ED8"/><path d="M1343.4,150.52 l6.5,6.5 l13.0,-14.3" fill="none" stroke="#FFF" stroke-width="4.16" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1352.5" y="228" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">Calibration card</text>
+<text x="1352.5" y="260" font-size="16" font-weight="400" fill="#475569" text-anchor="middle">a file a funder</text>
+<text x="1352.5" y="284" font-size="16" font-weight="400" fill="#475569" text-anchor="middle">can compare</text>
+<rect x="20" y="345" width="1460" height="120" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#sh)"/>
+<text x="44" y="382" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start">The four bars a candidate is scored against (Brier on all 189 proposals, lower is better)</text>
+<rect x="44" y="400" width="340" height="46" rx="23" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5"/>
+<text x="66" y="430" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Historical base rate</text>
+<text x="362" y="430" font-size="18" font-weight="800" fill="#64748B" text-anchor="end">0.211</text>
+<rect x="404" y="400" width="340" height="46" rx="23" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5"/>
+<text x="426" y="430" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Proposal length model</text>
+<text x="722" y="430" font-size="18" font-weight="800" fill="#64748B" text-anchor="end">0.213</text>
+<rect x="764" y="400" width="340" height="46" rx="23" fill="#EDE9FE" stroke="#6D28D9" stroke-width="1.5"/>
+<text x="786" y="430" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">LLM, raw</text>
+<text x="1082" y="430" font-size="18" font-weight="800" fill="#6D28D9" text-anchor="end">0.210</text>
+<rect x="1124" y="400" width="340" height="46" rx="23" fill="#E0E7FF" stroke="#1D4ED8" stroke-width="2.5"/>
+<text x="1146" y="430" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">LLM, recalibrated = the bar</text>
+<text x="1442" y="430" font-size="18" font-weight="800" fill="#1D4ED8" text-anchor="end">0.175</text>
+<rect x="20" y="495" width="1460" height="80" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" stroke-dasharray="6 5"/>
+<circle cx="58" cy="535" r="6" fill="none" stroke="#C2410C" stroke-width="3"/><path d="M64,535 h12 M72,535 v5 M76,535 v4" stroke="#C2410C" stroke-width="3" fill="none"/>
+<text x="100" y="530" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Real screening swaps in a funder's own past applications: private, so answers cannot be looked up.</text>
+<text x="100" y="556" font-size="16" font-weight="400" fill="#475569" text-anchor="start">Same page, same scoring; only the item file changes (format in src/data/build_items.py).</text>
+</svg>

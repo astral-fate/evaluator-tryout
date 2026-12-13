@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><style>
+.h1{font-size:34px;font-weight:700;fill:#0F172A}.h2{font-size:23px;font-weight:700;fill:#0F172A}
+.h3{font-size:17px;font-weight:700;fill:#0F172A}.t{font-size:15px;fill:#1E293B}.t2{font-size:14px;fill:#1E293B}
+.t2b{font-size:14px;font-weight:700;fill:#0F172A}.s{font-size:13px;fill:#475569}.th{font-size:13px;font-weight:700;fill:#FFFFFF}
+.tag{font-size:12px;font-weight:700;fill:#FFFFFF}.hw{font-size:19px;font-weight:700;fill:#FFFFFF}
+.m{font-family:Consolas, monospace;font-size:13px;fill:#1E293B}.big{font-size:40px;font-weight:700}
+</style></defs>
+<rect width="900" height="640" fill="#FFFFFF"/>
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.10"/></filter>
+<filter id="sh2" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.14"/></filter>
+<linearGradient id="hd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1E3A5F"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B91C1C"/></marker>
+</defs>
+<text x="30" y="40" font-size="21" font-weight="700" fill="#0F172A" text-anchor="start">When the LLM said X%, how often did it happen?</text>
+<rect x="110" y="80" width="520" height="470" fill="#F8FAFC" stroke="#E2E8F0"/>
+<line x1="110" y1="550" x2="630" y2="80" stroke="#94A3B8" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="401.20000000000005" y="249.2" font-size="14" font-weight="400" fill="#475569" text-anchor="end">perfect calibration</text>
+<text x="110" y="576" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">0%</text>
+<text x="98" y="555" font-size="14" font-weight="400" fill="#475569" text-anchor="end">0%</text>
+<text x="240.0" y="576" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">25%</text>
+<text x="98" y="437.5" font-size="14" font-weight="400" fill="#475569" text-anchor="end">25%</text>
+<text x="370.0" y="576" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">50%</text>
+<text x="98" y="320.0" font-size="14" font-weight="400" fill="#475569" text-anchor="end">50%</text>
+<text x="500.0" y="576" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">75%</text>
+<text x="98" y="202.5" font-size="14" font-weight="400" fill="#475569" text-anchor="end">75%</text>
+<text x="630.0" y="576" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">100%</text>
+<text x="98" y="85.0" font-size="14" font-weight="400" fill="#475569" text-anchor="end">100%</text>
+<text x="370.0" y="606" font-size="15" font-weight="600" fill="#475569" text-anchor="middle">forecast</text>
+<text x="40" y="315.0" font-size="15" font-weight="600" fill="#475569" text-anchor="middle" transform="rotate(-90 40 315.0)">observed rate</text>
+<path d="M169,550 L255,476 L344,420 L454,345 L576,235" fill="none" stroke="#6D28D9" stroke-width="3"/>
+<circle cx="169" cy="550" r="9" fill="#6D28D9" opacity="0.85"/>
+<circle cx="255" cy="476" r="14" fill="#6D28D9" opacity="0.85"/>
+<circle cx="344" cy="420" r="12" fill="#6D28D9" opacity="0.85"/>
+<circle cx="454" cy="345" r="13" fill="#6D28D9" opacity="0.85"/>
+<circle cx="576" cy="235" r="13" fill="#6D28D9" opacity="0.85"/>
+<path d="M181,504 L254,392 L356,331 L467,226 L568,171" fill="none" stroke="#1D4ED8" stroke-width="3"/>
+<circle cx="181" cy="504" r="16" fill="#1D4ED8" opacity="0.85"/>
+<circle cx="254" cy="392" r="16" fill="#1D4ED8" opacity="0.85"/>
+<circle cx="356" cy="331" r="11" fill="#1D4ED8" opacity="0.85"/>
+<circle cx="467" cy="226" r="8" fill="#1D4ED8" opacity="0.85"/>
+<circle cx="568" cy="171" r="9" fill="#1D4ED8" opacity="0.85"/>
+<circle cx="670" cy="150" r="9" fill="#6D28D9"/>
+<text x="688" y="156" font-size="17" font-weight="700" fill="#6D28D9" text-anchor="start">LLM, raw</text>
+<text x="688" y="180" font-size="15" font-weight="400" fill="#475569" text-anchor="start">too confident at</text>
+<text x="688" y="200" font-size="15" font-weight="400" fill="#475569" text-anchor="start">the top end</text>
+<circle cx="670" cy="250" r="9" fill="#1D4ED8"/>
+<text x="688" y="256" font-size="17" font-weight="700" fill="#1D4ED8" text-anchor="start">LLM, recalibrated</text>
+<text x="688" y="280" font-size="15" font-weight="400" fill="#475569" text-anchor="start">close to the line</text>
+<text x="688" y="300" font-size="15" font-weight="400" fill="#475569" text-anchor="start">after correction</text>
+<text x="660" y="360" font-size="14" font-weight="400" fill="#475569" text-anchor="start">dot size = number</text>
+<text x="660" y="380" font-size="14" font-weight="400" fill="#475569" text-anchor="start">of forecasts in bin</text>
+<text x="660" y="420" font-size="14" font-weight="400" fill="#475569" text-anchor="start">189 proposals × 2 questions</text>
+<text x="660" y="440" font-size="14" font-weight="400" fill="#475569" text-anchor="start">out-of-fold forecasts</text>
+</svg>

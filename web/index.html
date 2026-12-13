@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evaluator Tryout: a one-hour test for new AI safety grant evaluators</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Ccircle cx=%228%22 cy=%228%22 r=%227%22 fill=%22%230f6e63%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">Evaluator Tryout</div>
+  <div class="tag">Grantmaking 50x Hackathon · Track B (Evaluate)</div>
+</header>
+
+<main id="app">
+  <!-- Intro -->
+  <section id="intro" class="screen">
+    <h1>Can you tell which grant proposals will work out?</h1>
+    <p class="lede">AI safety funders say they cannot trust new grant evaluators until those evaluators have a track record, and a track record takes years. This test gives an early signal in one sitting. You read real Manifund proposals from 2023 to 2025 whose outcomes are now known but hidden from you, give two probabilities for each, and see how your calls compare with what happened.</p>
+
+    <div class="steps">
+      <div class="step"><span>1</span><b>Read</b> a real proposal as it was posted: title, summary, budget and full text.</div>
+      <div class="step"><span>2</span><b>Forecast</b> two things: did it reach its minimum funding, and was it later finished and closed out?</div>
+      <div class="step"><span>3</span><b>Get scored</b> against the real outcomes and against four baselines on the same proposals.</div>
+    </div>
+
+    <div class="bar-box">
+      <div class="bar-title">The bar to beat</div>
+      <p>Brier score on these 24 proposals (lower is better; 0 is perfect):</p>
+      <div id="intro-baselines" class="mini-table"></div>
+      <p class="muted">An LLM reading the full proposal ranks proposals well, but it is so overconfident that its raw forecasts score no better than the historical base rate. Corrected for overconfidence (fitted on other proposals), the same LLM is the real bar. Beating the base rate shows judgement; beating the recalibrated LLM shows judgement a machine does not have.</p>
+    </div>
+
+    <div class="start">
+      <label>Your name or alias (optional, shown on your calibration card)
+        <input id="alias" type="text" placeholder="e.g. Analyst 07" maxlength="40">
+      </label>
+      <div class="start-buttons">
+        <button class="btn primary" data-n="8">Quick tryout · 8 proposals (~15 min)</button>
+        <button class="btn" data-n="24">Full tryout · 24 proposals (~45 min)</button>
+      </div>
+      <p class="muted small" id="resume-note"></p>
+    </div>
+  </section>
+
+  <!-- Item -->
+  <section id="item" class="screen hidden">
+    <div class="progress"><div id="progress-fill"></div></div>
+    <div class="item-grid">
+      <article class="proposal">
+        <div class="meta" id="p-meta"></div>
+        <h2 id="p-title"></h2>
+        <p class="blurb" id="p-blurb"></p>
+        <div class="desc" id="p-desc"></div>
+      </article>
+      <aside class="forecast">
+        <div class="counter" id="counter"></div>
+        <div class="q">
+          <div class="q-label">Q1 · Did it reach its <b>minimum funding</b> on Manifund?</div>
+          <div class="slider-row"><input type="range" id="q-funded" min="1" max="99" value="50"><output id="o-funded">50%</output></div>
+        </div>
+        <div class="q">
+          <div class="q-label">Q2 · Was it later <b>finished and closed out</b> (marked complete)?</div>
+          <div class="slider-row"><input type="range" id="q-complete" min="1" max="99" value="25"><output id="o-complete">25%</output></div>
+          <div class="hint">Q2 cannot be higher than Q1: a project has to be funded before it can be completed.</div>
+        </div>
+        <div class="q">
+          <div class="q-label">One line on why (optional, kept on your card)</div>
+          <textarea id="q-note" rows="3" placeholder="e.g. Strong team, but the budget has no runway and the ask is for travel."></textarea>
+        </div>
+        <div class="context">Base rates across 189 similar proposals: <b>46%</b> reached minimum funding, <b>22%</b> were marked complete.</div>
+        <div class="nav">
+          <button class="btn" id="prev">Back</button>
+          <button class="btn primary" id="next">Next</button>
+        </div>
+        <button class="link" id="finish-early">Finish now and score what I've answered</button>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Results -->
+  <section id="results" class="screen hidden">
+    <h1 id="r-head"></h1>
+    <p class="lede" id="r-lede"></p>
+    <div class="score-row" id="score-row"></div>
+    <h3>Your score against the baselines on the same proposals</h3>
+    <div id="compare" class="compare"></div>
+    <h3>Calibration: when you said X%, how often did it happen?</h3>
+    <div id="calib" class="calib"></div>
+    <h3>Every proposal, revealed</h3>
+    <div id="reveal" class="reveal"></div>
+    <div class="actions">
+      <button class="btn primary" id="download">Download calibration card (JSON)</button>
+      <button class="btn" id="copy">Copy summary for a funder</button>
+      <button class="btn" id="restart">Start over</button>
+    </div>
+    <p class="muted small">Scoring: Brier score is the mean squared gap between your probability and what happened (1 or 0), averaged over both questions. Skill compares you with the base-rate guess: +20% means your error was 20% smaller than always guessing the historical rate.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  Proposals and outcomes from Manifund's public API (manifund.org/api/v0/projects), AI safety and governance grants posted Jan 2023 to May 2025. Outcomes are public platform records (funding reached; project marked complete), not judgements of research quality.
+</footer>
+
+<script src="items.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

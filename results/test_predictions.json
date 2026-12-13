@@ -1,0 +1,434 @@
+{
+ "8ca16ea8-f548-e9d0-34b7-3aa5670b2a5c": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.513461681549051,
+   "complete": 0.23158997466129916
+  },
+  "llm": {
+   "funded": 0.15,
+   "complete": 0.05
+  },
+  "llm_recal": {
+   "funded": 0.16841916803798174,
+   "complete": 0.10417101918020767
+  }
+ },
+ "7c7b4f70-6602-5f39-2592-6d7722980837": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.4794592630358099,
+   "complete": 0.22288257061049038
+  },
+  "llm": {
+   "funded": 0.95,
+   "complete": 0.85
+  },
+  "llm_recal": {
+   "funded": 0.8662843749159834,
+   "complete": 0.4493118516151802
+  }
+ },
+ "36e28be0-ef3f-4ddc-0a39-333049969020": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.4471783621152388,
+   "complete": 0.21479207523407717
+  },
+  "llm": {
+   "funded": 0.75,
+   "complete": 0.6
+  },
+  "llm_recal": {
+   "funded": 0.5484627356351663,
+   "complete": 0.3218441877420895
+  }
+ },
+ "edbdb13a-649d-1f46-3d10-7bdb5bc05c51": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.4854011335977614,
+   "complete": 0.2243884055657476
+  },
+  "llm": {
+   "funded": 0.15,
+   "complete": 0.05
+  },
+  "llm_recal": {
+   "funded": 0.06901054128267599,
+   "complete": 0.07369208616858887
+  }
+ },
+ "001f91b1-5857-36cf-776c-4eb9969ad101": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.46328759756395554,
+   "complete": 0.21881222272456513
+  },
+  "llm": {
+   "funded": 0.55,
+   "complete": 0.25
+  },
+  "llm_recal": {
+   "funded": 0.3909933891953329,
+   "complete": 0.18095332190553315
+  }
+ },
+ "43013ad4-8ba3-a101-0f84-05f8c6f562d8": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.4801873013160577,
+   "complete": 0.22306675809227391
+  },
+  "llm": {
+   "funded": 0.95,
+   "complete": 0.9
+  },
+  "llm_recal": {
+   "funded": 0.8675898245094809,
+   "complete": 0.4898266500908198
+  }
+ },
+ "cbc649f2-81fa-5ce3-3ad0-aefa726e9ed3": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.4667361465166206,
+   "complete": 0.2196770329828975
+  },
+  "llm": {
+   "funded": 0.75,
+   "complete": 0.45
+  },
+  "llm_recal": {
+   "funded": 0.5272600352247512,
+   "complete": 0.22531523566505943
+  }
+ },
+ "3446b297-26dc-81c8-2edc-be5dfffc7206": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.4488311188173817,
+   "complete": 0.21520317125902189
+  },
+  "llm": {
+   "funded": 0.85,
+   "complete": 0.4
+  },
+  "llm_recal": {
+   "funded": 0.21939071882165714,
+   "complete": 0.13844444287892194
+  }
+ },
+ "34fc2eac-40fa-1270-3ba0-1c44fc472a98": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.4476686503221181,
+   "complete": 0.2149139966753607
+  },
+  "llm": {
+   "funded": 0.85,
+   "complete": 0.7
+  },
+  "llm_recal": {
+   "funded": 0.6762699572290174,
+   "complete": 0.3319038984432058
+  }
+ },
+ "b47b5572-bd69-0255-fd41-294539d1789d": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.43469387086380795,
+   "complete": 0.21169525817970206
+  },
+  "llm": {
+   "funded": 0.95,
+   "complete": 0.9
+  },
+  "llm_recal": {
+   "funded": 0.8786205450153663,
+   "complete": 0.513073984644662
+  }
+ },
+ "e6a9c041-07f8-3b17-d0fb-a0944ef582d4": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.482412196424091,
+   "complete": 0.22363018104563143
+  },
+  "llm": {
+   "funded": 0.95,
+   "complete": 0.9
+  },
+  "llm_recal": {
+   "funded": 0.8797352575748049,
+   "complete": 0.4482785758471421
+  }
+ },
+ "4162c97e-ebcb-1b1e-b55f-1d1995b7e70d": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.475745621892633,
+   "complete": 0.2219443802848792
+  },
+  "llm": {
+   "funded": 0.75,
+   "complete": 0.4
+  },
+  "llm_recal": {
+   "funded": 0.4288741825591022,
+   "complete": 0.20008183023949108
+  }
+ },
+ "91fe2598-1306-1934-32fc-48d8bf3e8ef1": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.46276607005258985,
+   "complete": 0.21868157569647947
+  },
+  "llm": {
+   "funded": 0.85,
+   "complete": 0.7
+  },
+  "llm_recal": {
+   "funded": 0.6720771345030603,
+   "complete": 0.36546709619046014
+  }
+ },
+ "b7761cef-dc79-8d56-e854-38ee5962af10": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.44750620310668876,
+   "complete": 0.21487359768644113
+  },
+  "llm": {
+   "funded": 0.3,
+   "complete": 0.15
+  },
+  "llm_recal": {
+   "funded": 0.33621748086409414,
+   "complete": 0.11060794213290323
+  }
+ },
+ "c2754416-ff8a-d767-dade-79ec9105da9d": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.4784340008237653,
+   "complete": 0.2226233344081226
+  },
+  "llm": {
+   "funded": 0.15,
+   "complete": 0.05
+  },
+  "llm_recal": {
+   "funded": 0.06007966833466124,
+   "complete": 0.06512992131063582
+  }
+ },
+ "86e7b963-c8b0-9611-04fe-27890b92acb5": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.4583353830257154,
+   "complete": 0.21757306817357921
+  },
+  "llm": {
+   "funded": 0.15,
+   "complete": 0.05
+  },
+  "llm_recal": {
+   "funded": 0.07301709924196277,
+   "complete": 0.07240630032078631
+  }
+ },
+ "d587a9b8-94d1-6694-1c19-a0db7802ae47": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.47206698615682574,
+   "complete": 0.22101715468370645
+  },
+  "llm": {
+   "funded": 0.99,
+   "complete": 0.22
+  },
+  "llm_recal": {
+   "funded": 0.9739782923886339,
+   "complete": 0.5713500473546759
+  }
+ },
+ "6e398761-239b-a442-0e01-63c7bef9aa9d": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.4636198047903521,
+   "complete": 0.21889546220721023
+  },
+  "llm": {
+   "funded": 0.75,
+   "complete": 0.4
+  },
+  "llm_recal": {
+   "funded": 0.5168507313243558,
+   "complete": 0.20937989548127078
+  }
+ },
+ "8de8f1fa-f4ca-52f1-0678-a4ee3d3ecb78": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.4662500064920898,
+   "complete": 0.21955502285510975
+  },
+  "llm": {
+   "funded": 0.55,
+   "complete": 0.25
+  },
+  "llm_recal": {
+   "funded": 0.23864426813282755,
+   "complete": 0.14254452292325406
+  }
+ },
+ "784c6514-fe59-bc49-e6d1-79257aa12ff5": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.45740837189452493,
+   "complete": 0.21734145221300502
+  },
+  "llm": {
+   "funded": 0.75,
+   "complete": 0.4
+  },
+  "llm_recal": {
+   "funded": 0.508398246716428,
+   "complete": 0.1991920060587566
+  }
+ },
+ "7bbffa72-390c-388b-9f8d-88c9d5c5ddd1": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.4421165534181069,
+   "complete": 0.21353474610207993
+  },
+  "llm": {
+   "funded": 0.65,
+   "complete": 0.35
+  },
+  "llm_recal": {
+   "funded": 0.21939071882165714,
+   "complete": 0.13844444287892194
+  }
+ },
+ "c7288c92-12fe-56cd-7d0c-834114c92815": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.4692649188914878,
+   "complete": 0.220312232179695
+  },
+  "llm": {
+   "funded": 0.75,
+   "complete": 0.4
+  },
+  "llm_recal": {
+   "funded": 0.3290084628106225,
+   "complete": 0.17847643192802834
+  }
+ },
+ "2856726b-1eab-83f9-8dc1-500ee02c6abd": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.46140046610056035,
+   "complete": 0.21833964927512478
+  },
+  "llm": {
+   "funded": 0.45,
+   "complete": 0.2
+  },
+  "llm_recal": {
+   "funded": 0.21928889349206612,
+   "complete": 0.13904553709000883
+  }
+ },
+ "c29c8cf4-84c9-c558-3046-afc8f67011b3": {
+  "base_rate": {
+   "funded": 0.46060606060606063,
+   "complete": 0.21818181818181817
+  },
+  "word_count": {
+   "funded": 0.47476711917456266,
+   "complete": 0.2216975397408822
+  },
+  "llm": {
+   "funded": 0.95,
+   "complete": 0.85
+  },
+  "llm_recal": {
+   "funded": 0.764339294119423,
+   "complete": 0.4246621407009665
+  }
+ }
+}

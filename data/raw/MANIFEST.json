@@ -1,0 +1,26 @@
+{
+ "source": "https://manifund.org/api/v0/projects (paginated with ?before=)",
+ "fetched_utc": "2026-12-13",
+ "n_projects": 2287,
+ "fields_kept": [
+  "id",
+  "title",
+  "slug",
+  "created_at",
+  "blurb",
+  "description",
+  "stage",
+  "funding_goal",
+  "min_funding",
+  "type",
+  "causes",
+  "txns"
+ ],
+ "fields_dropped": [
+  "creator",
+  "profiles",
+  "bids"
+ ],
+ "why_dropped": "personal identifiers not needed for any analysis",
+ "sha256_slim": "08fe6aaf6fdf6b81ce48b616ab2293c30f9934ee61cef0ab615770fcfdaa6497"
+}

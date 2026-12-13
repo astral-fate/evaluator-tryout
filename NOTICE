@@ -1,0 +1,8 @@
+Third-party content in this repository
+
+- data/raw/manifund_projects.json, data/*.json, web/items.js: project titles, summaries and descriptions written by
+  their authors and published on Manifund (https://manifund.org), retrieved through Manifund's public API on
+  13 Dec 2026. They are reproduced for research and evaluation only; the MIT license does not apply to them.
+  Each proposal in the app links back to its Manifund page.
+- slides/shots/manifund_apollo.png, slides/shots/apollo_crop.png: screenshots of a public Manifund project page.
+- slides/kit/: slide and figure helpers (python-pptx, SVG) by the author, reused across projects.

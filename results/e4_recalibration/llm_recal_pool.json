@@ -1,0 +1,2837 @@
+[
+{
+"id": "0189ee9f-0564-aab3-d3c6-7786d7fad680",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.7
+},
+"recal": {
+"funded": 0.6846742460075247,
+"complete": 0.33833738840286004
+}
+},
+{
+"id": "1447b1f7-9750-ee4a-fe75-56f76f7b0a16",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.4286256438973848,
+"complete": 0.19599869352692076
+}
+},
+{
+"id": "812dd4b0-645f-880c-b9c7-df69adf9790e",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.2512632903876782,
+"complete": 0.14309925746700536
+}
+},
+{
+"id": "295ebfcb-de92-9bd8-7b90-8b4ef89be265",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.4170417823171035,
+"complete": 0.18906737188787942
+}
+},
+{
+"id": "e66b3bb6-d0c9-b533-5127-d7ca78a2437a",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.35,
+"complete": 0.15
+},
+"recal": {
+"funded": 0.15790635792090976,
+"complete": 0.10629816536617366
+}
+},
+{
+"id": "4015f90d-f179-88f2-986a-b998318aa001",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.6
+},
+"recal": {
+"funded": 0.6720771345030603,
+"complete": 0.28359034347972717
+}
+},
+{
+"id": "1b224ab7-545b-5f3d-9cfe-eb974fa93864",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.23864426813282755,
+"complete": 0.14254452292325406
+}
+},
+{
+"id": "39fedeee-ebc9-fe1d-3680-42696f7b41c7",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.55,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.3304880631915638,
+"complete": 0.15635664426685122
+}
+},
+{
+"id": "c9770d3e-c8de-22ab-7da6-18cefe179820",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.4170417823171035,
+"complete": 0.18906737188787942
+}
+},
+{
+"id": "78ffdac3-4e7b-47f0-4f4d-e3d26d596fc0",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.15,
+"complete": 0.05
+},
+"recal": {
+"funded": 0.0582580963126187,
+"complete": 0.057287612773507475
+}
+},
+{
+"id": "89e07fba-1066-ba99-0154-1fe7678f0b11",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.4288741825591022,
+"complete": 0.20008183023949108
+}
+},
+{
+"id": "8bd6c036-9ed6-e04a-449c-fd777b5cfb2f",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.24816249289686926,
+"complete": 0.13407069923891393
+}
+},
+{
+"id": "fab2ad6d-8987-a353-d50a-3244d468afca",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.35,
+"complete": 0.15
+},
+"recal": {
+"funded": 0.17459802077357628,
+"complete": 0.12356853236969013
+}
+},
+{
+"id": "16aebb97-7a4a-cbf8-e6ba-a5ce65e66c79",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.55,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.31373544761485456,
+"complete": 0.14534169752385337
+}
+},
+{
+"id": "f94e22a9-9b04-f558-bb33-33e6f34d4bf4",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.24035254593913594,
+"complete": 0.13388655945696493
+}
+},
+{
+"id": "7c610521-58de-fdd8-b6b4-bffd14b62205",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.5,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.28858227496585437,
+"complete": 0.16119432161300712
+}
+},
+{
+"id": "cacb5873-2b87-79f2-d754-60d6b6264427",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.4170417823171035,
+"complete": 0.18906737188787942
+}
+},
+{
+"id": "97d9f831-1927-9c3c-b70b-997421c5f1cb",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.3950445871982738,
+"complete": 0.19210968900109737
+}
+},
+{
+"id": "cba459fb-754b-d83a-3fc4-f67a4dc22ebe",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.7
+},
+"recal": {
+"funded": 0.6968240645737944,
+"complete": 0.384830276131092
+}
+},
+{
+"id": "0d732dba-68e8-73e9-d397-19d076358cbf",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.3909933891953329,
+"complete": 0.18095332190553315
+}
+},
+{
+"id": "221c9366-a0c1-0130-6d6f-57f57e71b27d",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.6730469848664681,
+"complete": 0.20937989548127078
+}
+},
+{
+"id": "250db86c-a790-2fde-9a6c-f1383f654d24",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.8786205450153663,
+"complete": 0.20723204866303163
+}
+},
+{
+"id": "a5e88b7e-2b43-673c-9a43-54920f852d35",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.15,
+"complete": 0.05
+},
+"recal": {
+"funded": 0.06901054128267599,
+"complete": 0.07369208616858887
+}
+},
+{
+"id": "efbbd2d8-9493-f7a3-e1f6-501df155e9b7",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.01,
+"complete": 0.01
+},
+"recal": {
+"funded": 0.0031678381217188018,
+"complete": 0.03242596233691036
+}
+},
+{
+"id": "bbb72e09-3163-9e53-e0d2-ba57b5c6bbb2",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.3950445871982738,
+"complete": 0.19210968900109737
+}
+},
+{
+"id": "867e10bc-a770-3c38-6054-bfda7ff0967d",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.8742172878339933,
+"complete": 0.20601431141648113
+}
+},
+{
+"id": "b491f95e-aeb5-4203-cd18-1586f1384395",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.38803244577919466,
+"complete": 0.18527616261680188
+}
+},
+{
+"id": "c032715d-e547-053e-1c3d-88197b1c123d",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.35,
+"complete": 0.15
+},
+"recal": {
+"funded": 0.15499444207470925,
+"complete": 0.11936851518300542
+}
+},
+{
+"id": "64c81096-5abd-8bc7-67ab-06f360326825",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.6
+},
+"recal": {
+"funded": 0.7067755826945462,
+"complete": 0.2974095692170858
+}
+},
+{
+"id": "3a1cab63-ee88-21c3-8a6f-bfb95ffa12d5",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.403809564233956,
+"complete": 0.1599980819702024
+}
+},
+{
+"id": "478c9c3f-941f-33b0-41ce-0359e6957081",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.65
+},
+"recal": {
+"funded": 0.5338878546120837,
+"complete": 0.3076779463267594
+}
+},
+{
+"id": "5fc5e415-744a-cdcd-c81b-9895d0da8e14",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.6,
+"complete": 0.3
+},
+"recal": {
+"funded": 0.35654953377690346,
+"complete": 0.17662664594980196
+}
+},
+{
+"id": "bb6a4e59-d4b6-e44b-76f6-ff1185a8fad3",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.46,
+"complete": 0.22
+},
+"recal": {
+"funded": 0.25578433316140936,
+"complete": 0.14306967413923347
+}
+},
+{
+"id": "069a1e9f-9aa8-6fc0-bfd6-77fae8b2715a",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.46,
+"complete": 0.22
+},
+"recal": {
+"funded": 0.2265165735014316,
+"complete": 0.14562420807177798
+}
+},
+{
+"id": "c3f955f0-a03d-d66b-d01a-eb7febfba882",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.46,
+"complete": 0.22
+},
+"recal": {
+"funded": 0.22647754899456013,
+"complete": 0.14648816904647047
+}
+},
+{
+"id": "9b0b8610-bbdf-fc34-134f-3b6582b34a79",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.24035254593913594,
+"complete": 0.13388655945696493
+}
+},
+{
+"id": "d71671fe-c08e-fcdd-1dd5-f0ddf0405a80",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.45
+},
+"recal": {
+"funded": 0.4170417823171035,
+"complete": 0.225830940767891
+}
+},
+{
+"id": "7c61631e-7af2-54fd-7f44-8347748d03bb",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.9
+},
+"recal": {
+"funded": 0.8773083204303829,
+"complete": 0.49592799015178013
+}
+},
+{
+"id": "81889846-f111-8733-e743-d63e1dfbeb80",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.23481189879380066,
+"complete": 0.12525852090520959
+}
+},
+{
+"id": "b5c145fa-9152-a611-ea31-ff68224cf397",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.55,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.2899618785416339,
+"complete": 0.14925429296125622
+}
+},
+{
+"id": "4cc5fcaf-bbfc-d15d-5139-ccb332188202",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.7
+},
+"recal": {
+"funded": 0.6762699572290174,
+"complete": 0.3319038984432058
+}
+},
+{
+"id": "e98de7cb-76c4-23f8-859f-bca0e5bde788",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.8797352575748049,
+"complete": 0.20335543733727968
+}
+},
+{
+"id": "1281a6f5-cc59-76b2-c680-246720729436",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.5338878546120837,
+"complete": 0.21231130698994657
+}
+},
+{
+"id": "a29c1de3-db89-81d7-9115-963eacd978ea",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.55,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.31373544761485456,
+"complete": 0.14534169752385337
+}
+},
+{
+"id": "99d3a1ae-cb87-288d-47bc-ac350b2fd226",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.85
+},
+"recal": {
+"funded": 0.8854843886468844,
+"complete": 0.521388380551736
+}
+},
+{
+"id": "3d7a4d23-cab0-3cc0-5c9c-ea3d54049b70",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.55,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.3137007439743042,
+"complete": 0.1599980819702024
+}
+},
+{
+"id": "b5cf58ee-a0d1-e344-51fd-f2ad95157e93",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.6
+},
+"recal": {
+"funded": 0.6968240645737944,
+"complete": 0.3218441877420895
+}
+},
+{
+"id": "b03a744f-1f9d-7ba4-1ee9-6ad91384cf2b",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.46,
+"complete": 0.22
+},
+"recal": {
+"funded": 0.22647754899456013,
+"complete": 0.14648816904647047
+}
+},
+{
+"id": "f1f46b84-5a13-0ac3-f3b4-c8e66e7ffdb5",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.35,
+"complete": 0.15
+},
+"recal": {
+"funded": 0.1544121167773863,
+"complete": 0.11932160356099325
+}
+},
+{
+"id": "fb9cde73-cedb-37cf-c431-1f92d0ae7702",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.4170417823171035,
+"complete": 0.15278268824918498
+}
+},
+{
+"id": "efe767d8-8aae-4353-badb-6187f8086269",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.6
+},
+"recal": {
+"funded": 0.6605667060758156,
+"complete": 0.2806532352198699
+}
+},
+{
+"id": "96fd6555-a476-0d8a-088d-7183d251d90d",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.15,
+"complete": 0.05
+},
+"recal": {
+"funded": 0.06007966833466124,
+"complete": 0.06512992131063582
+}
+},
+{
+"id": "76654896-1b9b-a551-90ea-d874f04c2ee0",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.42131640676345705,
+"complete": 0.19540055414630972
+}
+},
+{
+"id": "b3a175a8-0b4f-5707-84bc-44e6f88802f0",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.3933812710006026,
+"complete": 0.20601431141648113
+}
+},
+{
+"id": "cb75cb76-1239-8da9-ae22-d95ffcccbe75",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.6762699572290174,
+"complete": 0.21231130698994657
+}
+},
+{
+"id": "e082678f-cada-2640-b36e-d216159e0fbb",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.3909933891953329,
+"complete": 0.18095332190553315
+}
+},
+{
+"id": "552888c5-0312-b359-d58f-442eeb41b4c6",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.55,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.3137007439743042,
+"complete": 0.1599980819702024
+}
+},
+{
+"id": "dc4527a1-2dcc-632d-b986-97104cbd4972",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.9,
+"complete": 0.85
+},
+"recal": {
+"funded": 0.7851830041499995,
+"complete": 0.521388380551736
+}
+},
+{
+"id": "4c2921fb-43c9-48c5-6176-f900b6161b2e",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.9
+},
+"recal": {
+"funded": 0.8742172878339933,
+"complete": 0.4805935942410509
+}
+},
+{
+"id": "21b5c669-a5d7-811f-2a3c-7934217e9dd8",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.46,
+"complete": 0.22
+},
+"recal": {
+"funded": 0.22830492273225425,
+"complete": 0.13367721310648656
+}
+},
+{
+"id": "d101ba01-170e-cdf6-0c97-80e1ab78d424",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.15,
+"complete": 0.05
+},
+"recal": {
+"funded": 0.0582580963126187,
+"complete": 0.057287612773507475
+}
+},
+{
+"id": "9806ad4c-43e0-6225-4f75-593e5c716974",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.85
+},
+"recal": {
+"funded": 0.895261925103933,
+"complete": 0.4641239793556618
+}
+},
+{
+"id": "a426c31d-8189-d941-0e36-799afc28a1a6",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.23864426813282755,
+"complete": 0.14254452292325406
+}
+},
+{
+"id": "b1e4a373-c4cf-6cb7-082c-8a76d0ebea18",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.35,
+"complete": 0.15
+},
+"recal": {
+"funded": 0.1726259053159482,
+"complete": 0.11369155400528265
+}
+},
+{
+"id": "91959ecd-d51c-0402-cb72-8759045be0de",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.4286256438973848,
+"complete": 0.19599869352692076
+}
+},
+{
+"id": "256dbfb9-7cda-f8a5-1c48-926c2221eb75",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.15,
+"complete": 0.05
+},
+"recal": {
+"funded": 0.06007966833466124,
+"complete": 0.06512992131063582
+}
+},
+{
+"id": "0c839de8-754f-ca76-800c-b6afbe71c92e",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.15,
+"complete": 0.05
+},
+"recal": {
+"funded": 0.06268596737671553,
+"complete": 0.053414441449961096
+}
+},
+{
+"id": "cebdc9c1-3d43-47f5-f5e1-48a9f3467d64",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.4286256438973848,
+"complete": 0.158450118245102
+}
+},
+{
+"id": "d65f3401-de91-734e-0ec1-dbec15e5d1a9",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.21939071882165714,
+"complete": 0.13844444287892194
+}
+},
+{
+"id": "aa9d541e-250b-7434-f9a0-5a8ec0ed0558",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.6
+},
+"recal": {
+"funded": 0.8854843886468844,
+"complete": 0.3218441877420895
+}
+},
+{
+"id": "36737b03-b113-47bd-59f1-a9da81eeb4ad",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.85
+},
+"recal": {
+"funded": 0.8797352575748049,
+"complete": 0.4482785758471421
+}
+},
+{
+"id": "07c0e73a-96e3-3235-7cbd-99265cbd99a7",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.4170417823171035,
+"complete": 0.20723204866303163
+}
+},
+{
+"id": "403efcdd-724b-1c9c-6787-578a5fe2e98e",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.3909933891953329,
+"complete": 0.18095332190553315
+}
+},
+{
+"id": "33b9f171-1399-e108-ca13-5d36a8442268",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.8797352575748049,
+"complete": 0.20335543733727968
+}
+},
+{
+"id": "ede6f20b-2932-ebd3-64de-9575b8243175",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.7067755826945462,
+"complete": 0.21476216583351027
+}
+},
+{
+"id": "b89561e8-e0ec-9b07-83c2-7e0f3e783586",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.38803244577919466,
+"complete": 0.18527616261680188
+}
+},
+{
+"id": "a3bec07e-9e42-7bf0-a0f3-a1a6ab05a6e4",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.6,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.34277199451572965,
+"complete": 0.15607418162892717
+}
+},
+{
+"id": "6e0b7d47-ba9f-6dc9-92fe-c7484ec8aa14",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.8854843886468844,
+"complete": 0.22230809629412743
+}
+},
+{
+"id": "26fae1ff-2650-20fe-aba4-d1a8940242b3",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.6
+},
+"recal": {
+"funded": 0.6605667060758156,
+"complete": 0.2806532352198699
+}
+},
+{
+"id": "d17def93-e0d0-e9a9-3d2f-339c8b79d612",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.6,
+"complete": 0.3
+},
+"recal": {
+"funded": 0.3664471021241963,
+"complete": 0.17103116392686074
+}
+},
+{
+"id": "983b5677-9aa0-850f-5f05-7842015b55cb",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.24816249289686926,
+"complete": 0.13407069923891393
+}
+},
+{
+"id": "d481a425-e7be-9c1d-16ad-857c0bccbb7f",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.85
+},
+"recal": {
+"funded": 0.8854843886468844,
+"complete": 0.521388380551736
+}
+},
+{
+"id": "d9e1ec13-c186-0fed-9924-b5c54c6975f0",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.8786205450153663,
+"complete": 0.20723204866303163
+}
+},
+{
+"id": "cdbcc6b0-57f2-d798-2982-3164a40f14b6",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.4286256438973848,
+"complete": 0.19599869352692076
+}
+},
+{
+"id": "91a8db82-e254-ad0e-c60e-fa111405aa97",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.22131893621271634,
+"complete": 0.12611139590605366
+}
+},
+{
+"id": "cde4795f-e1fc-0975-81a8-f1a1077b41b1",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.35,
+"complete": 0.15
+},
+"recal": {
+"funded": 0.1544121167773863,
+"complete": 0.11932160356099325
+}
+},
+{
+"id": "925ac095-db73-eb7b-0ec3-f3c91f14c236",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.8746239746633937,
+"complete": 0.20467101659559594
+}
+},
+{
+"id": "a8d5d457-eff4-26fa-3fc5-0426ddc64ec7",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.38803244577919466,
+"complete": 0.18527616261680188
+}
+},
+{
+"id": "f872f53b-c07c-4c1c-7a3e-96bbe1473b6a",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.85
+},
+"recal": {
+"funded": 0.8576869212864937,
+"complete": 0.4211283029472092
+}
+},
+{
+"id": "4003ca3b-da46-558f-863a-c1d75064ebc6",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.2512632903876782,
+"complete": 0.14309925746700536
+}
+},
+{
+"id": "6ba99761-c108-30e0-8f7c-7c9726951fab",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.5533774844498143,
+"complete": 0.21476216583351027
+}
+},
+{
+"id": "d9e6d8cd-e786-663e-9d47-512a77aa186e",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.6
+},
+"recal": {
+"funded": 0.8773083204303829,
+"complete": 0.2850059294171405
+}
+},
+{
+"id": "317b1c0e-bf4d-beff-b7ff-ccb7d2e0261b",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.4286256438973848,
+"complete": 0.158450118245102
+}
+},
+{
+"id": "b6cf19b3-13df-5262-a2bd-2efe8c089e56",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.55,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.32624708957588233,
+"complete": 0.158450118245102
+}
+},
+{
+"id": "28fddc7d-eae3-1953-7ff3-23efdd8d7026",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.5152881776169208,
+"complete": 0.1928796886671882
+}
+},
+{
+"id": "822c4906-79c6-a811-1688-9f3517c6733c",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.5533774844498143,
+"complete": 0.21476216583351027
+}
+},
+{
+"id": "d4e8beb9-877b-bc6c-f223-7c0723c6b067",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.95
+},
+"recal": {
+"funded": 0.8746239746633937,
+"complete": 0.6558223769581353
+}
+},
+{
+"id": "1fc088be-f95f-f52e-b06b-469e4e327815",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.9
+},
+"recal": {
+"funded": 0.8742172878339933,
+"complete": 0.4805935942410509
+}
+},
+{
+"id": "10205e5c-fa1d-5d5d-e3c9-759352d1ee4e",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.4288741825591022,
+"complete": 0.20008183023949108
+}
+},
+{
+"id": "893bab8f-d500-f1d4-ef7c-2c778417456e",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.6605667060758156,
+"complete": 0.1991920060587566
+}
+},
+{
+"id": "4ed52c90-18b8-b3c0-758c-9416889b5eee",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.23864426813282755,
+"complete": 0.14254452292325406
+}
+},
+{
+"id": "84206596-a346-f14e-0e66-7cc4bd939d94",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.2512632903876782,
+"complete": 0.14309925746700536
+}
+},
+{
+"id": "4599f623-ba52-6eab-38ef-08032f58d44e",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.8797352575748049,
+"complete": 0.20335543733727968
+}
+},
+{
+"id": "384f9d10-a312-bebe-5842-90fedb344fdd",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.35,
+"complete": 0.15
+},
+"recal": {
+"funded": 0.18434426617886315,
+"complete": 0.12348987604122025
+}
+},
+{
+"id": "a5cefa1c-f2df-877a-34da-c770a57c0588",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.15,
+"complete": 0.05
+},
+"recal": {
+"funded": 0.0661967369030208,
+"complete": 0.055225728438862344
+}
+},
+{
+"id": "f2ccbb1b-e1b7-1bc7-af62-7d3c59566c7e",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.35,
+"complete": 0.15
+},
+"recal": {
+"funded": 0.1726259053159482,
+"complete": 0.11369155400528265
+}
+},
+{
+"id": "ed062972-b970-8b66-0443-f0eb1519a9d7",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.6
+},
+"recal": {
+"funded": 0.6605667060758156,
+"complete": 0.2806532352198699
+}
+},
+{
+"id": "2516a656-6615-e019-b4b0-bbe67c4c8513",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.9
+},
+"recal": {
+"funded": 0.8797352575748049,
+"complete": 0.5106637669508911
+}
+},
+{
+"id": "3f260cc0-ad93-b35a-3f08-77337d52cdc9",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.85
+},
+"recal": {
+"funded": 0.8746239746633937,
+"complete": 0.4804268733381167
+}
+},
+{
+"id": "b68051c2-a108-0777-4945-05b33f90589a",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.23864426813282755,
+"complete": 0.14254452292325406
+}
+},
+{
+"id": "6abac2ec-ac68-23f0-3fe0-0a8402920541",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.6590329602746517,
+"complete": 0.20909545851800657
+}
+},
+{
+"id": "458890d9-d0a3-cbf6-6b94-538887000155",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.15,
+"complete": 0.05
+},
+"recal": {
+"funded": 0.0661967369030208,
+"complete": 0.055225728438862344
+}
+},
+{
+"id": "122f704e-9c6c-b870-8828-34bf9c46fc51",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.55,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.32053559274632376,
+"complete": 0.15278268824918498
+}
+},
+{
+"id": "3f3f8af3-66f3-881b-3abe-9cced3aba7e2",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.21928889349206612,
+"complete": 0.13904553709000883
+}
+},
+{
+"id": "36795daf-cdd7-4042-ab10-6c3747236c77",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.3933812710006026,
+"complete": 0.18947054116642986
+}
+},
+{
+"id": "02c0ff18-78c5-b5f0-470a-af594378ab58",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.7067755826945462,
+"complete": 0.21476216583351027
+}
+},
+{
+"id": "e396d7a4-d965-6177-a82a-fd3b6123fda6",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.3950445871982738,
+"complete": 0.15733668744907725
+}
+},
+{
+"id": "c8246157-0ae4-116b-f935-ce4fc1b38766",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.7
+},
+"recal": {
+"funded": 0.6762699572290174,
+"complete": 0.3319038984432058
+}
+},
+{
+"id": "214c875b-ec1c-609b-9f48-c3a5d885619f",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.65
+},
+"recal": {
+"funded": 0.5533774844498143,
+"complete": 0.3219932972559148
+}
+},
+{
+"id": "e3ac54de-4964-3ba8-e1bf-af6d2ec8ec2f",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.38803244577919466,
+"complete": 0.18527616261680188
+}
+},
+{
+"id": "0b37cc54-8ea5-633c-0730-a48e1394b720",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.55,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.29754188465690323,
+"complete": 0.14478515886583096
+}
+},
+{
+"id": "46869014-818f-4b70-4aa7-8f939efe6e05",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.4288741825591022,
+"complete": 0.20008183023949108
+}
+},
+{
+"id": "6c6dfcf3-8d3f-d4c0-c849-7cfdb6de84e6",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.6
+},
+"recal": {
+"funded": 0.67717748961904,
+"complete": 0.2946936000201134
+}
+},
+{
+"id": "634964a7-d78a-4d06-f834-f7ddbf02e886",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.5168507313243558,
+"complete": 0.20937989548127078
+}
+},
+{
+"id": "2556a215-1716-5f3f-049e-17c50b44ee24",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.6
+},
+"recal": {
+"funded": 0.6762699572290174,
+"complete": 0.28592850250153157
+}
+},
+{
+"id": "191c1e2d-4a77-f7e0-9e02-34a76a61b64e",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.85
+},
+"recal": {
+"funded": 0.8773083204303829,
+"complete": 0.4379314455814909
+}
+},
+{
+"id": "3b51657e-7b38-5014-b0fa-57e21edf268a",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.85
+},
+"recal": {
+"funded": 0.8797352575748049,
+"complete": 0.4482785758471421
+}
+},
+{
+"id": "9314b81e-76c0-c83d-73f5-338088bc99f4",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.46,
+"complete": 0.22
+},
+"recal": {
+"funded": 0.22830492273225425,
+"complete": 0.13367721310648656
+}
+},
+{
+"id": "910b2c09-a3bb-d1c4-b361-d26d527381d6",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.3933812710006026,
+"complete": 0.20601431141648113
+}
+},
+{
+"id": "63771db9-76d0-2def-fe31-b7c81f367abb",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.55,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.31373544761485456,
+"complete": 0.14534169752385337
+}
+},
+{
+"id": "28f39820-221d-b98a-aa2c-91a82b16dfee",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.6
+},
+"recal": {
+"funded": 0.7067755826945462,
+"complete": 0.2974095692170858
+}
+},
+{
+"id": "eb97d19f-a543-7791-7f19-6398a0b7101b",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.35,
+"complete": 0.15
+},
+"recal": {
+"funded": 0.16841916803798174,
+"complete": 0.10417101918020767
+}
+},
+{
+"id": "d58f7a1f-2421-89db-d4d6-acb21c5de0b2",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.2,
+"complete": 0.1
+},
+"recal": {
+"funded": 0.07655663034199946,
+"complete": 0.09690092838861682
+}
+},
+{
+"id": "ec0286f5-8098-85be-d7bd-bc80debd0461",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.5168507313243558,
+"complete": 0.20937989548127078
+}
+},
+{
+"id": "f60c8432-db34-65e9-b44e-cbadd8b5f02a",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.85
+},
+"recal": {
+"funded": 0.8854843886468844,
+"complete": 0.521388380551736
+}
+},
+{
+"id": "ee16b373-4f8a-f93e-5493-993229df3074",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.6
+},
+"recal": {
+"funded": 0.5533774844498143,
+"complete": 0.2974095692170858
+}
+},
+{
+"id": "74582eda-0ae7-6ced-ca2a-3d5e2c962f3b",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.55,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.3137007439743042,
+"complete": 0.1599980819702024
+}
+},
+{
+"id": "ea0fd746-40a8-53b6-f8a1-41ea9356d943",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.6720771345030603,
+"complete": 0.20335543733727968
+}
+},
+{
+"id": "cd4f0114-896b-fac4-3ab0-59cec177737e",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.5272600352247512,
+"complete": 0.20467101659559594
+}
+},
+{
+"id": "24ba12ce-69b7-3111-06e6-c1c088f5556e",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.6
+},
+"recal": {
+"funded": 0.6762699572290174,
+"complete": 0.28592850250153157
+}
+},
+{
+"id": "80b0e3a9-9c76-da0c-53ee-41990567818b",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.6,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.3590924414943211,
+"complete": 0.14534169752385337
+}
+},
+{
+"id": "87c691e6-dd16-f77d-58df-46db056b8328",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.4170417823171035,
+"complete": 0.18906737188787942
+}
+},
+{
+"id": "c703d81b-312e-5fb4-9f98-79b33e69d9d2",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.3
+},
+"recal": {
+"funded": 0.38803244577919466,
+"complete": 0.16735432979660309
+}
+},
+{
+"id": "fbbda62d-f373-da2f-63a0-191213213651",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.6
+},
+"recal": {
+"funded": 0.5152881776169208,
+"complete": 0.27952489300284533
+}
+},
+{
+"id": "3a2e5f44-83c2-db11-90f6-2a1d90577dbe",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.3909933891953329,
+"complete": 0.14478515886583096
+}
+},
+{
+"id": "eeea9b6d-e6db-d87f-8eef-80780bb4d410",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.46,
+"complete": 0.22
+},
+"recal": {
+"funded": 0.22647754899456013,
+"complete": 0.14648816904647047
+}
+},
+{
+"id": "44fc0f90-f504-3c4e-eab6-55124337e6d4",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.4170417823171035,
+"complete": 0.18906737188787942
+}
+},
+{
+"id": "1977c3e6-e5da-8443-3a22-ed371cfa4454",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.35,
+"complete": 0.15
+},
+"recal": {
+"funded": 0.1726259053159482,
+"complete": 0.11369155400528265
+}
+},
+{
+"id": "0761da8a-9737-a53c-96d1-9957718a770b",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.403809564233956,
+"complete": 0.1928796886671882
+}
+},
+{
+"id": "51b9e659-2486-5f9b-bf49-342b095580ce",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.21939071882165714,
+"complete": 0.13844444287892194
+}
+},
+{
+"id": "ccc92951-6113-180e-31a8-f227e3e5debf",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.6
+},
+"recal": {
+"funded": 0.7067755826945462,
+"complete": 0.2974095692170858
+}
+},
+{
+"id": "833663e8-3edb-5a50-06e3-0418439e45bf",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.46,
+"complete": 0.22
+},
+"recal": {
+"funded": 0.2584996047279997,
+"complete": 0.15047171404200327
+}
+},
+{
+"id": "a0dee8a5-6447-21d4-5d65-e7c7447125fe",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.55,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.2973697207343715,
+"complete": 0.15607418162892717
+}
+},
+{
+"id": "d5814bc2-90ce-05f7-30c0-6d9448f29fe3",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.15
+},
+"recal": {
+"funded": 0.23481189879380066,
+"complete": 0.10417101918020767
+}
+},
+{
+"id": "0afa071e-a754-f66f-672b-46a34bd4ed18",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.55,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.3290084628106225,
+"complete": 0.16119432161300712
+}
+},
+{
+"id": "d3060c60-beec-9c6a-6f69-ccf8cc10d603",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.5272600352247512,
+"complete": 0.20467101659559594
+}
+},
+{
+"id": "c76614f2-7d71-ae49-c0e2-9d32d642ea3c",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.6,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.33621748086409414,
+"complete": 0.14925429296125622
+}
+},
+{
+"id": "2c2e595e-c91d-5dcf-0563-b500fdad802b",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.6692390500450138,
+"complete": 0.20601431141648113
+}
+},
+{
+"id": "fe6db9e0-46c8-9df9-a749-75758148fcb7",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.40922322983768983,
+"complete": 0.184674079281639
+}
+},
+{
+"id": "f3ace75e-858b-ceea-112a-9c68ea0bab82",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.67717748961904,
+"complete": 0.20467101659559594
+}
+},
+{
+"id": "0826256b-b18f-7764-c1cc-30d07920112f",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.8773083204303829,
+"complete": 0.20937989548127078
+}
+},
+{
+"id": "3acc5817-fab8-a509-e9bd-b8fecc9c8b77",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.85
+},
+"recal": {
+"funded": 0.512186239252197,
+"complete": 0.4482785758471421
+}
+},
+{
+"id": "6708ebff-f058-1113-6e03-4558c3e1f016",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.15,
+"complete": 0.1
+},
+"recal": {
+"funded": 0.06268596737671553,
+"complete": 0.08104709814945728
+}
+},
+{
+"id": "39d6e7d5-bb12-41a2-ceaf-71fa618385d5",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.6,
+"complete": 0.25
+},
+"recal": {
+"funded": 0.34176278652865666,
+"complete": 0.14478515886583096
+}
+},
+{
+"id": "ba308b71-c961-a44c-0f1f-64091ec89482",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.9
+},
+"recal": {
+"funded": 0.8576869212864937,
+"complete": 0.47518935254114725
+}
+},
+{
+"id": "8ca16ea8-f548-e9d0-34b7-3aa5670b2a5c",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.35,
+"complete": 0.15
+},
+"recal": {
+"funded": 0.16841916803798174,
+"complete": 0.10417101918020767
+}
+},
+{
+"id": "7c7b4f70-6602-5f39-2592-6d7722980837",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.85
+},
+"recal": {
+"funded": 0.8662843749159834,
+"complete": 0.4493118516151802
+}
+},
+{
+"id": "36e28be0-ef3f-4ddc-0a39-333049969020",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.6
+},
+"recal": {
+"funded": 0.5484627356351663,
+"complete": 0.3218441877420895
+}
+},
+{
+"id": "edbdb13a-649d-1f46-3d10-7bdb5bc05c51",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.15,
+"complete": 0.05
+},
+"recal": {
+"funded": 0.06901054128267599,
+"complete": 0.07369208616858887
+}
+},
+{
+"id": "001f91b1-5857-36cf-776c-4eb9969ad101",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.3909933891953329,
+"complete": 0.18095332190553315
+}
+},
+{
+"id": "43013ad4-8ba3-a101-0f84-05f8c6f562d8",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.9
+},
+"recal": {
+"funded": 0.8675898245094809,
+"complete": 0.4898266500908198
+}
+},
+{
+"id": "cbc649f2-81fa-5ce3-3ad0-aefa726e9ed3",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.45
+},
+"recal": {
+"funded": 0.5272600352247512,
+"complete": 0.22531523566505943
+}
+},
+{
+"id": "3446b297-26dc-81c8-2edc-be5dfffc7206",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.21939071882165714,
+"complete": 0.13844444287892194
+}
+},
+{
+"id": "34fc2eac-40fa-1270-3ba0-1c44fc472a98",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.7
+},
+"recal": {
+"funded": 0.6762699572290174,
+"complete": 0.3319038984432058
+}
+},
+{
+"id": "b47b5572-bd69-0255-fd41-294539d1789d",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.9
+},
+"recal": {
+"funded": 0.8786205450153663,
+"complete": 0.513073984644662
+}
+},
+{
+"id": "e6a9c041-07f8-3b17-d0fb-a0944ef582d4",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.95,
+"complete": 0.85
+},
+"recal": {
+"funded": 0.8797352575748049,
+"complete": 0.4482785758471421
+}
+},
+{
+"id": "4162c97e-ebcb-1b1e-b55f-1d1995b7e70d",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.65,
+"complete": 0.35
+},
+"recal": {
+"funded": 0.4288741825591022,
+"complete": 0.20008183023949108
+}
+},
+{
+"id": "91fe2598-1306-1934-32fc-48d8bf3e8ef1",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.85,
+"complete": 0.75
+},
+"recal": {
+"funded": 0.6720771345030603,
+"complete": 0.36546709619046014
+}
+},
+{
+"id": "b7761cef-dc79-8d56-e854-38ee5962af10",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.6,
+"complete": 0.15
+},
+"recal": {
+"funded": 0.33621748086409414,
+"complete": 0.11060794213290323
+}
+},
+{
+"id": "c2754416-ff8a-d767-dade-79ec9105da9d",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.15,
+"complete": 0.05
+},
+"recal": {
+"funded": 0.06007966833466124,
+"complete": 0.06512992131063582
+}
+},
+{
+"id": "86e7b963-c8b0-9611-04fe-27890b92acb5",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.15,
+"complete": 0.05
+},
+"recal": {
+"funded": 0.07301709924196277,
+"complete": 0.07240630032078631
+}
+},
+{
+"id": "d587a9b8-94d1-6694-1c19-a0db7802ae47",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.99,
+"complete": 0.95
+},
+"recal": {
+"funded": 0.9739782923886339,
+"complete": 0.5713500473546759
+}
+},
+{
+"id": "6e398761-239b-a442-0e01-63c7bef9aa9d",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.5168507313243558,
+"complete": 0.20937989548127078
+}
+},
+{
+"id": "8de8f1fa-f4ca-52f1-0678-a4ee3d3ecb78",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.23864426813282755,
+"complete": 0.14254452292325406
+}
+},
+{
+"id": "784c6514-fe59-bc49-e6d1-79257aa12ff5",
+"outcomes": {
+"funded": 1,
+"complete": 0
+},
+"raw": {
+"funded": 0.75,
+"complete": 0.4
+},
+"recal": {
+"funded": 0.508398246716428,
+"complete": 0.1991920060587566
+}
+},
+{
+"id": "7bbffa72-390c-388b-9f8d-88c9d5c5ddd1",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.21939071882165714,
+"complete": 0.13844444287892194
+}
+},
+{
+"id": "c7288c92-12fe-56cd-7d0c-834114c92815",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.55,
+"complete": 0.3
+},
+"recal": {
+"funded": 0.3290084628106225,
+"complete": 0.17847643192802834
+}
+},
+{
+"id": "2856726b-1eab-83f9-8dc1-500ee02c6abd",
+"outcomes": {
+"funded": 0,
+"complete": 0
+},
+"raw": {
+"funded": 0.45,
+"complete": 0.2
+},
+"recal": {
+"funded": 0.21928889349206612,
+"complete": 0.13904553709000883
+}
+},
+{
+"id": "c29c8cf4-84c9-c558-3046-afc8f67011b3",
+"outcomes": {
+"funded": 1,
+"complete": 1
+},
+"raw": {
+"funded": 0.9,
+"complete": 0.85
+},
+"recal": {
+"funded": 0.764339294119423,
+"complete": 0.4246621407009665
+}
+}
+]
