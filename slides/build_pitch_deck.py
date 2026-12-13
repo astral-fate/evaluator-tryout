@@ -137,8 +137,8 @@ D.log_card(s, 6.75, 2.8, 6.13, 2.2, "The same record in data/raw (API fields kep
             ("funding_goal", f"{rec['funding_goal']:,.0f}", False), ("min_funding ", f"{rec['min_funding']:,.0f}", False),
             ("txns (sum)  ", f"{sum(t['amount'] for t in rec['txns'] if t.get('token') == 'USD'):,.0f} USD", True)])
 qrs5 = [("api", "Source: Manifund API", "manifund.org/api/v0/projects"),
-        ("hf", "Data mirror (HF)", "datasets/FatimahEmadEldin/\nevaluator-tryout \u00b7 private until review"),
-        ("gh", "Code + results", "github.com/astral-fate/\nevaluator-tryout \u00b7 private until review")]
+        ("hf", "Data mirror (HF)", "datasets/FatimahEmadEldin/\nevaluator-tryout \u00b7 public"),
+        ("gh", "Code + results", "github.com/astral-fate/\nevaluator-tryout \u00b7 public")]
 for i, (k, h, sub) in enumerate(qrs5):
     D.qr_card(s, 0.45 + i * 4.18, 5.55, 4.0, 1.35, k, h, sub)
 
@@ -312,15 +312,15 @@ D.text(s, 0.75, 4.05, 7.8, 2.6, [
      ("the platform outcomes are too noisy: switch to blinded expert ratings before going further.", {})]],
     size=12.5, color=LIGHT, spacing=1.1, space_after=9)
 D.qr_card(s, 8.95, 3.5, 3.93, 1.5, "demo", "Try it now", "evaluator-tryout.vercel.app\n8 proposals, about 15 minutes")
-D.qr_card(s, 8.95, 5.2, 3.93, 1.5, "gh", "Code, data, results", "github.com/astral-fate/evaluator-tryout\nprivate until review")
+D.qr_card(s, 8.95, 5.2, 3.93, 1.5, "gh", "Code, data, results", "github.com/astral-fate/evaluator-tryout\npublic, MIT")
 
 # ==== 9 · thank you ================================================================================================
 D.thanks_slide("TRACK B  ·  EVALUATE",
                ["Who can we trust to give away AI safety money?",
                 "Ask them to forecast the past. Score them against a recalibrated LLM. Know in an hour, not in two years."],
                "Fatimah Emad Eldin  ·  Cairo University", None,
-               [("demo", "Live demo", "evaluator-tryout.vercel.app"), ("hf", "The dataset", "HF · private until review"),
-                ("gh", "Code + results", "GitHub · private until review"), ("api", "The source", "Manifund public API")])
+               [("demo", "Live demo", "evaluator-tryout.vercel.app"), ("hf", "The dataset", "Hugging Face · public"),
+                ("gh", "Code + results", "GitHub · public"), ("api", "The source", "Manifund public API")])
 
 pngs = D.save_and_verify(HERE / "Evaluator_Tryout_Pitch.pptx")
 contact_sheets(pngs, HERE / "_render")
